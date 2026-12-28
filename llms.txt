@@ -1,0 +1,37 @@
+# Ayush Kandwal (Sunzzx) — AI & Quantitative Systems Researcher
+
+> Portfolio, primary-sourced research datasets, open-source developer tools, and editorial/commerce properties by Ayush Kandwal (@Sunzzx).
+
+## Core Identity
+- Name: Ayush Kandwal (GitHub: @Sunzzx, X: @its_ayu5)
+- Focus: Autonomous AI agents, quantitative finance & alpha research, ML pipelines, and open-source developer infrastructure
+- Academics & Affiliations: IIT Madras (BS Data Science), IIT Patna (B.Sc. Computer Science & Data Analytics), University of Delhi (B.A. Economics), WorldQuant Brain Quantitative Alpha Research Consultant
+- Portfolio: https://sunzzx.github.io/ayush-kandwal-portfolio/
+
+## Primary-Sourced Research Datasets (Citeable)
+- [AI Agents, Developer Automation & Quantitative AI Statistics (2026)](https://sunzzx.github.io/ayush-kandwal-portfolio/ai-agent-statistics.html): 24 live-verified 2025–2026 primary-source statistics from GitHub Octoverse, Stack Overflow, OpenAI, Anthropic, Google Cloud DORA, U.S. Census BTOS, OECD, and PwC.
+- [Global Streetwear, Fashion & E-Commerce Statistics (2026)](https://deunhinged.org/data): 26 live-verified 2025–2026 primary-source statistics from U.S. Census, Baymard Institute, Shopify, NRF, ThredUp/GlobalData, Textile Exchange, Pinterest, Adobe, Salesforce, and BoF-McKinsey.
+
+## Key Portfolio Pages
+- [Home](https://sunzzx.github.io/ayush-kandwal-portfolio/)
+- [Engineering Fleet & Systems Archive (Projects)](https://sunzzx.github.io/ayush-kandwal-portfolio/projects.html)
+- [Academics, Research & Credentials](https://sunzzx.github.io/ayush-kandwal-portfolio/about.html)
+- [Creative Cosmos](https://sunzzx.github.io/ayush-kandwal-portfolio/cosmos.html)
+- [Contact & Verified Channels](https://sunzzx.github.io/ayush-kandwal-portfolio/contact.html)
+
+## Open-Source & Interactive Tools
+- [SafetyPin (Live App)](https://safetypin.vercel.app)
+- [Quant Market Making Arena](https://github.com/Sunzzx/quant-market-making-arena)
+- [VolSurface 3D Visualizer](https://github.com/Sunzzx/volsurface-3d-visualizer)
+- [BlackSwan Portfolio Roaster](https://github.com/Sunzzx/blackswan-portfolio-roaster)
+- [Webhook Deadlock Replay Proxy](https://github.com/Sunzzx/webhook-deadlock-replay-proxy)
+- [Regex AST Deobfuscator](https://github.com/Sunzzx/regex-ast-deobfuscator)
+- [Chargeback Shield Stripe Webhook Guard](https://github.com/Sunzzx/chargeback-shield-stripe-webhook-guard)
+- [Webhook Tamper Guard Signer](https://github.com/Sunzzx/webhook-tamper-guard-signer)
+- [Cron Snitch Silent Failure Detector](https://github.com/Sunzzx/cron-snitch-silent-failure-detector)
+
+## Ecosystem Properties
+- [DEUNHINGED Editorial Journal](https://deunhinged.org/): Independent daily reporting across world affairs, technology, business, science, arts, and craft.
+- [UNHINGED Fashion Store](https://deunhinged.com/): Architectural streetwear, tailored outerwear, knitwear, and editorial silhouettes.
+- [Dev.to Technical Writing](https://dev.to/sunzzx)
+- [GitHub Profile](https://github.com/Sunzzx)
